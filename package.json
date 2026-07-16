@@ -1,0 +1,36 @@
+{
+  "name": "mixture-of-agents",
+  "version": "0.1.0",
+  "description": "Mixture-of-Agents deliberation skill for OpenClaw - orchestrate multiple models in parallel and synthesize responses",
+  "main": "dist/moa.js",
+  "types": "dist/moa.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint src/**/*.ts",
+    "example": "ts-node examples/basic.ts",
+    "example:production": "ts-node examples/production-usage.ts",
+    "cache": "ts-node bin/cache-cli.ts"
+  },
+  "keywords": [
+    "openclaw",
+    "skill",
+    "mixture-of-agents",
+    "moa",
+    "multi-model",
+    "deliberation",
+    "aggregation"
+  ],
+  "author": "OpenClaw",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "typescript": "^5.4.5",
+    "vitest": "^1.6.0",
+    "eslint": "^9.4.0"
+  },
+  "peerDependencies": {
+    "openclaw": "*"
+  }
+}
