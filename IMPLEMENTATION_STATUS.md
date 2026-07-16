@@ -1,7 +1,8 @@
 # MoA Deliberation Skill - Implementation Status
 
-**Status:** ✅ **Phase 3 Complete — Integration Tested**  
+**Status:** ✅ **Deployed to GitHub**  
 **Date:** 2026-07-15 15:35 PDT  
+**Repository:** https://github.com/jarbach/mixture-of-agents  
 **Time Spent:** ~120 minutes total  
 
 ---
